@@ -7,10 +7,6 @@ on:
       - dev
       - 'integration/**'
   push:
-    branches:
-      - main
-      - dev
-      - 'integration/**'
 
 permissions:
   contents: read
