@@ -67,6 +67,6 @@ Claude Code CLI는 사용자의 로컬 터미널에서 작업하고, `gh`로 PR�
 
 목표는 `main`·`dev`·`integration/*`에 PR과 **필수 CI check**를 강제하고 작업 브랜치는 보호 대상에서 제외하는 것이다. 일반 merge만 허용하고 merge commit 제목은 PR 제목을 기본값으로 두며, auto-merge와 병합 후 head 브랜치 자동 삭제를 활성화한다. 혼자 운영하는 동안 필수 승인 수는 0개로 두고, 협업 시 `main` 승인 요건을 다시 검토한다. 보호 규칙·secret·저장소 설정은 문서 작성이나 PR 생성 권한만으로 임의 변경하지 않는다.
 
-**2026-12-05 `homeServer-Docs` 확인 결과:** `main`·`dev`·`integration/*`의 삭제 및 non-fast-forward 금지와 PR 경유 ruleset이 활성화돼 있다. `.github/workflows/docs-check.yml`은 문서와 로컬 링크를 검사하지만, ruleset에 필수 check는 지정되지 않았다. 일반 merge 외에 squash·rebase가 허용되고 저장소의 auto-merge는 켜져 있다. 따라서 문서 전용 `auto` 정책을 정했더라도 현재 GitHub에 안전하게 자동 병합을 예약할 수는 없다. 보호 규칙에 `docs-check`를 필수로 지정하기 전에는 PR을 열어 두고 결과를 보고한다. 이 문서만으로 GitHub 보호 규칙이 바뀌지는 않는다.
+**2026-12-05 `homeServer-Docs` 확인 결과:** `main`·`dev`·`integration/*`의 삭제 및 non-fast-forward 금지와 PR 경유 ruleset이 활성화돼 있으며, GitHub Actions의 `docs-check`가 필수 check로 지정돼 있다. 저장소의 auto-merge도 켜져 있어 문서 전용 `auto` PR은 필수 검사 통과 후 GitHub auto-merge로 일반 merge commit을 만들 수 있다. 일반 merge 외에 squash·rebase도 여전히 허용되므로 저장소의 모든 정책 목표가 강제된다고 표현해서는 안 된다. 이 문서만으로 GitHub 설정이 유지·강제되는 것은 아니며, 실제 상태는 API와 PR에서 확인한다.
 
 이 문서는 적용 상태를 설명할 뿐 GitHub 보호 규칙·secret·배포 구성을 변경하지 않는다.
