@@ -4,11 +4,13 @@
 - 범위: 조직 저장소의 브랜치, 커밋, PR, CI, 문서 운영 및 Claude Code CLI의 작업 경계
 - 이 문서는 조직이 공유할 **목표 정책**을 정리한다. 각 저장소에 실제로 강제되는 규칙은 GitHub ruleset·Actions·저장소 설정을 별도로 확인한다.
 
-개인 Obsidian의 「HomeServer PaaS Organization Github 통합 전략(+ claude code CLI 적극 사용)」 노드가 운영 규칙의 원본이고, `paas-github-workflow` Skill은 확정된 규칙을 실행 절차로 옮긴다. 팀이 참조할 정책은 이 문서로 공유한다. 규칙 변경 시 원본 노드부터 수정하고 Skill·공개 문서·GitHub 설정이 같은 정책을 가리키는지 확인한다. 정책 문서나 AI의 판단만으로 GitHub 보호 규칙이 강제되지는 않는다.
+개인 Obsidian의 「HomeServer PaaS Organization Github 통합 전략(+ claude code CLI 적극 사용)」 노드가 운영 규칙의 원본이고, GitHub 작업 Skill은 확정된 규칙을 실행 절차로 옮긴다. 팀이 참조할 정책은 이 문서로 공유한다. 규칙 변경 시 원본 노드부터 수정하고 Skill·공개 문서·GitHub 설정이 같은 정책을 가리키는지 확인한다. 정책 문서나 AI의 판단만으로 GitHub 보호 규칙이 강제되지는 않는다.
+
+공유 문서의 위치·변경 이력·요청 시 버전 계승은 [PaaS 문서 관리 규칙](../governance/PaaS-문서-관리-규칙.md)을 따른다. 이 문서는 현재 GitHub 협업 전략의 공유 문서이며, 새 버전은 사용자가 요청할 때만 이전 내용을 계승하는 별도 문서로 만든다.
 
 ## 1. 저장소와 브랜치
 
-조직 전체에 영향을 주는 문서·결정은 `homeServer-Docs`에서, 특정 앱·GitOps·Ansible 저장소에만 해당하는 문서는 해당 저장소에서 관리한다. 한 작업이 여러 저장소에 걸치면 저장소별 PR을 나누고 연결한다.
+조직 전체에 영향을 주는 문서·결정은 `homeServer-Docs`에서, 특정 앱·GitOps·Ansible 저장소에만 해당하는 문서는 해당 저장소에서 관리한다. 기존 구조 변경은 관련 저장소의 Issue에 배경과 방향을 남기고, 실제 변경은 PR로 관리한다. 한 작업이 여러 저장소에 걸치면 저장소별 PR을 나누고 연결한다.
 
 | 브랜치 | 역할 | 생성·PR 방향 |
 |---|---|---|
